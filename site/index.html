@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Meu Site</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- BANNER -->
+  <header class="banner">
+    <div class="slides">
+      <img src="images/banner1.jpg" class="slide" alt="Banner 1">
+      <img src="images/banner2.jpg" class="slide" alt="Banner 2">
+      <img src="images/banner3.jpg" class="slide" alt="Banner 3">
+    </div>
+    <button class="prev" aria-label="Anterior">‹</button>
+    <button class="next" aria-label="Próximo">›</button>
+  </header>
+
+  <main>
+    <!-- MENSAGEM DE BOAS-VINDAS -->
+    <section id="welcome" class="container">
+      <h1>Bem-vindo ao nosso site!</h1>
+      <p>Obrigado pela visita — aqui mostramos nossos trabalhos e álbuns de fotos.</p>
+    </section>
+
+    <!-- ÁLBUNS -->
+    <section id="albums" class="container">
+      <h2>Álbuns</h2>
+      <div class="album-grid">
+        <a class="album" href="album1.html">
+          <img src="images/album1/thumb1.jpg" alt="Álbum 1">
+          <h3>Álbum 1</h3>
+        </a>
+        <!-- copie mais blocos <a class="album"...> para outros álbuns -->
+      </div>
+    </section>
+
+    <!-- TEXTO BREVE -->
+    <section id="about" class="container">
+      <h2>Sobre</h2>
+      <p>Aqui vai um texto breve sobre você, seu negócio ou o propósito do site. Duas ou três linhas são suficientes.</p>
+    </section>
+
+    <!-- LINK WHATSAPP -->
+    <section class="container contact">
+      <!-- Substitua 5511999998888 pelo seu número (55 = Brasil; sem +, parênteses ou espaços) -->
+      <a class="whatsapp-button" href="https://wa.me/5511999998888?text=Ol%C3%A1%2C%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es" target="_blank" rel="noopener">
+        Fale conosco no WhatsApp
+      </a>
+    </section>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>

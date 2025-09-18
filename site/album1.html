@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Álbum 1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <a href="index.html">← Voltar</a>
+    <h1>Álbum 1</h1>
+
+    <div class="gallery">
+      <!-- cada img tem data-full apontando para a imagem maior -->
+      <img src="images/album1/thumb1.jpg" data-full="images/album1/1.jpg" alt="Foto 1">
+      <img src="images/album1/thumb2.jpg" data-full="images/album1/2.jpg" alt="Foto 2">
+      <!-- adicione mais imagens conforme precisar -->
+    </div>
+  </main>
+
+  <!-- LIGHTBOX (overlay) -->
+  <div id="lightbox" class="lightbox hidden" aria-hidden="true">
+    <button id="lightbox-close" class="lb-close" aria-label="Fechar">✕</button>
+    <img id="lightbox-img" alt="Foto ampliada">
+  </div>
+
+  <script src="album.js"></script>
+</body>
+</html>
